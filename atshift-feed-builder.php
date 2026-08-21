@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: atshift Feed Builder
- * Plugin URI: https://upf.at-shift.net/feed-builder/
- * Description: Build safe RSS and JSON feeds from WordPress, atshift Fields, and atshift User Profile Fields data.
- * Version: 0.3.2
+ * Plugin URI: https://upf.at-shift.net/en/feed-builder/
+ * Description: Build safe RSS and JSON feeds from WordPress posts, custom fields, and author profile data.
+ * Version: 0.3.3
  * Author: @shift
- * Author URI: https://cfs.at-shift.net/
+ * Author URI: https://cfs.at-shift.net/en/
  * License: GPLv2 or later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain: atshift-feed-builder
@@ -20,7 +20,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'ATSHIFT_FEED_BUILDER_VERSION', '0.3.2' );
+define( 'ATSHIFT_FEED_BUILDER_VERSION', '0.3.3' );
 define( 'ATSHIFT_FEED_BUILDER_FILE', __FILE__ );
 define( 'ATSHIFT_FEED_BUILDER_DIR', plugin_dir_path( __FILE__ ) );
 define( 'ATSHIFT_FEED_BUILDER_URL', plugin_dir_url( __FILE__ ) );
